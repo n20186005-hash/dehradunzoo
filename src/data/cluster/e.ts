@@ -26,7 +26,7 @@ export const groupE: ClusterPage[] = [
           heading: 'Robber’s Cave (Gucchhu Pani)',
           body: [
             'Robber’s Cave, also called Gucchhu Pani, is one of the ideas most commonly associated with a Dehradun Zoo visit. Treat it as a separate outing rather than a place you can assume is right next door.',
-            'We cannot give you verified travel times or distances between the zoo and Robber’s Cave, and we cannot confirm its access, timings or entry details. Check those independently with the operator or the official channel before you build it into your day.',
+            'The Dehradun district administration describes Robber’s Cave as a natural picnic spot where a stream disappears underground and reappears. Check local conditions, current entry arrangements and the route separately before setting out. The distance and travel time from the zoo are not verified here.',
           ],
         },
         {
@@ -39,8 +39,8 @@ export const groupE: ClusterPage[] = [
         {
           heading: 'Forest Research Institute',
           body: [
-            'The Forest Research Institute is the third idea frequently mentioned alongside the zoo. It is its own destination, with its own location and access rules.',
-            'As with the others, we do not publish unverified travel times, entry details or facilities. Verify them with the operator or official channel on the day you intend to go.',
+            'The Forest Research Institute is a separate research campus and museum destination. ICFRE describes its silviculture gallery as covering forest growth, threats and sustainable management.',
+            'FRI describes its museum as a visitor attraction and publishes temporary closure notices. Check its current circulars for your date and confirm museum access, fees and hours before travelling.',
           ],
         },
         {
@@ -90,7 +90,7 @@ export const groupE: ClusterPage[] = [
           heading: 'रॉबर्स केव (गुच्चू पानी)',
           body: [
             'रॉबर्स केव, जिसे गुच्चू पानी भी कहा जाता है, देहरादून जू की यात्रा से सबसे अधिक जोड़ी जाने वाली जगहों में से एक है। इसे एक अलग भ्रमण मानें, यह न मानें कि यह ठीक बगल में ही है।',
-            'जू और रॉबर्स केव के बीच की पक्की यात्रा-अवधि या दूरी हम नहीं बता सकते, और न ही इसकी पहुँच, समय या प्रवेश विवरण की पुष्टि कर सकते हैं। अपने दिन में इसे जोड़ने से पहले इन्हें संचालक या आधिकारिक माध्यम से स्वयं जाँच लें।',
+            'देहरादून जिला प्रशासन के अनुसार रॉबर्स केव एक प्राकृतिक पिकनिक स्थल है जहाँ जलधारा भूमिगत होकर फिर दिखाई देती है। जाने से पहले स्थानीय परिस्थितियाँ, मौजूदा प्रवेश व्यवस्था और मार्ग जाँचें। जू से दूरी और यात्रा-अवधि की यहाँ पुष्टि नहीं हुई है।',
           ],
         },
         {
@@ -103,8 +103,8 @@ export const groupE: ClusterPage[] = [
         {
           heading: 'फॉरेस्ट रिसर्च इंस्टीट्यूट',
           body: [
-            'फॉरेस्ट रिसर्च इंस्टीट्यूट वह तीसरी जगह है जिसका ज़िक्र अक्सर जू के साथ होता है। यह अपने आप में एक गंतव्य है, अपनी जगह और पहुँच के नियमों के साथ।',
-            'बाकी की तरह यहाँ भी हम बिना पुष्टि किए यात्रा-अवधि, प्रवेश विवरण या सुविधाएँ नहीं बताते। जिस दिन जाना हो, उस दिन संचालक या आधिकारिक माध्यम से इनकी पुष्टि कर लें।',
+            'फॉरेस्ट रिसर्च इंस्टीट्यूट एक अलग शोध परिसर और संग्रहालय गंतव्य है। आईसीएफआरई के अनुसार इसकी सिल्वीकल्चर गैलरी में वन वृद्धि, खतरों और टिकाऊ प्रबंधन की जानकारी है।',
+            'एफआरआई अपने संग्रहालय को आगंतुकों के आकर्षण के रूप में बताता है और अस्थायी बंदी की सूचनाएँ प्रकाशित करता है। जाने की तारीख के लिए उसके ताज़ा परिपत्र देखें और संग्रहालय प्रवेश, शुल्क व समय की पुष्टि करें।',
           ],
         },
         {
@@ -844,8 +844,8 @@ export const groupE: ClusterPage[] = [
         {
           heading: 'Robber’s Cave (Gucchhu Pani)',
           body: [
-            'Robber’s Cave, also called Gucchhu Pani, is a separate place that is often paired with a zoo visit. We cannot confirm its location relative to the zoo, its access, its timings or its entry details.',
-            'Check all of that independently with the operator or official channel before you decide to include it, and do not assume it is close just because it appears on the same lists.',
+            'The Dehradun district administration describes Robber’s Cave as a natural picnic spot where a stream disappears underground and reappears. It is a separate destination from the zoo.',
+            'Check local conditions and current access before visiting. The journey between the zoo and the cave, opening hours and fees should be checked separately.',
           ],
         },
         {
@@ -912,8 +912,8 @@ export const groupE: ClusterPage[] = [
         {
           heading: 'रॉबर्स केव (गुच्चू पानी)',
           body: [
-            'रॉबर्स केव, जिसे गुच्चू पानी भी कहते हैं, एक अलग जगह है जिसे अक्सर जू की यात्रा के साथ जोड़ा जाता है। जू के सापेक्ष इसकी जगह, इसकी पहुँच, इसके समय या प्रवेश विवरण की हम पुष्टि नहीं कर सकते।',
-            'इसे शामिल करने का फैसला करने से पहले यह सब संचालक या आधिकारिक माध्यम से स्वतंत्र रूप से जाँचें, और केवल इसलिए इसे पास न मानें कि यह उन्हीं सूचियों में दिखता है।',
+            'देहरादून जिला प्रशासन के अनुसार रॉबर्स केव एक प्राकृतिक पिकनिक स्थल है जहाँ जलधारा भूमिगत होकर फिर दिखाई देती है। यह जू से अलग गंतव्य है।',
+            'जाने से पहले स्थानीय परिस्थितियाँ और मौजूदा पहुँच जाँचें। जू से गुफा की यात्रा, खुलने का समय और शुल्क अलग से जाँचें।',
           ],
         },
         {

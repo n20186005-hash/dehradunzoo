@@ -1,6 +1,6 @@
 # Dehradun Zoo visitor guide
 
-Independent nonprofit tourism and public education guide in the existing mixed Hindi/English single-page structure. Static Astro7.3.2, Node24.21.0, pnpm12.3.4; original dependency pins retained, Wrangler4.130.0 now pinned locally for reproducible default npx deployment.
+Independent nonprofit tourism and public education guide in the existing mixed Hindi/English single-page structure. Static Astro 7.4.7, Node 24.21.0, pnpm 12.3.4, and Wrangler 4.168.0 are pinned for reproducible builds and deployment.
 
 Run `pnpm install --frozen-lockfile`, `pnpm check`, `npm run build`, `npx wrangler deploy --dry-run`. Native script permissions remain restricted to esbuild and workerd. No global allow/ignore-scripts policy.
 
